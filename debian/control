@@ -1,0 +1,15 @@
+Source: osmo-banc-rescue
+Section: net
+Priority: optional
+Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/bbaranoff/rescue
+Rules-Requires-Root: no
+
+Package: osmo-banc-rescue
+Architecture: all
+Depends: ${misc:Depends}, bash, python3
+Description: GSM bench module rescue: the rescue image
+ A logical module of the GSM bench, taken out of osmo-operator. Its files are
+ installed as they are into /opt/GSM/rescue.
